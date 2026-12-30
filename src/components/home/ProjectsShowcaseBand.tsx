@@ -30,9 +30,9 @@ interface ProjectsShowcaseBandProps {
 
 const FILTER_TABS: { id: "all" | ProjectItem["category"]; label: string }[] = [
   { id: "all", label: "All (6)" },
+  { id: "data", label: "Data Eng (2)" },
   { id: "ai", label: "AI / ML (2)" },
   { id: "fullstack", label: "Full Stack (2)" },
-  { id: "data", label: "Data Eng (2)" },
 ];
 
 function ProjectCardArtwork({ project }: { project: ProjectItem }) {

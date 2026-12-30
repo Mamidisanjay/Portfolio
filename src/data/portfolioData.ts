@@ -285,8 +285,120 @@ export const portfolioData = {
 
   projects: [
     {
-      id: "diffusion-aware-forgery-detection",
+      id: "transportation-analytics-goodcabs",
       index: "01",
+      title: "Transportation Analytics Data Platform (The GoodCabs)",
+      shortTitle: "The GoodCabs Lakehouse",
+      subtitle: "End-to-End Medallion Lakehouse for 356K+ Ride Transactions",
+      shortSubtitle: "Databricks · PySpark · Delta Lake",
+      category: "data",
+      categoryLabel: "Data Engineering",
+      statusLabel: "356K+ Rows",
+      technologies: [
+        "Databricks",
+        "PySpark",
+        "Spark SQL",
+        "Databricks LakeFlow",
+        "Delta Lake",
+        "Amazon S3",
+        "Unity Catalog",
+      ],
+      description:
+        "End-to-end transportation analytics data platform implementing Bronze, Silver, and Gold Medallion Architecture to process 356K+ ride-hailing transactions with Auto Loader, Auto CDC, SCD Type 1, declarative expectations, and Unity Catalog RBAC.",
+      features: [
+        "Processed 356K+ ride-hailing transactions",
+        "Bronze, Silver & Gold Medallion Architecture",
+        "Incremental ingestion using Auto Loader (cloudFiles)",
+        "LakeFlow Auto CDC & SCD Type 1 processing",
+        "Declarative data quality expectations",
+        "Unity Catalog role-based access control",
+      ],
+      metrics: [
+        { label: "Processed", value: "356K+", sublabel: "Ride transactions" },
+        { label: "Architecture", value: "3-Layer", sublabel: "Bronze · Silver · Gold" },
+        { label: "Governance", value: "Unity", sublabel: "RBAC access control" },
+      ],
+      architectureHighlights: [
+        {
+          label: "Bronze → Silver → Gold Flow",
+          detail:
+            "Raw S3 files land incrementally via Auto Loader (cloudFiles), are cleansed with declarative expectations in Silver, and modeled into analytics tables in Gold.",
+        },
+        {
+          label: "LakeFlow Auto CDC & SCD Type 1",
+          detail:
+            "Applies automated change-data-capture merges to maintain current entity state cleanly without duplicate records.",
+        },
+        {
+          label: "Unity Catalog Governance",
+          detail:
+            "Enforces centralized schema cataloging, lineage visibility, and fine-grained RBAC across lakehouse assets.",
+        },
+      ],
+      githubUrl: "https://github.com/Mamidisanjay/The-GoodCabs",
+      image: assetPath("/images/transportation-lakehouse.jpg"),
+      realScreenshot: {
+        src: assetPath("/images/real/goodcabs-dash.png"),
+        caption: "Actual GoodCabs Databricks Analytics Dashboard",
+      },
+      previewType: "goodcabs",
+    },
+    {
+      id: "atlikon-sports-bar-lakehouse",
+      index: "02",
+      title: "Atlikon – Sports Bar Data Engineering & Lakehouse Platform",
+      shortTitle: "Atlikon Lakehouse",
+      subtitle: "Multi-Source Medallion Lakehouse with BI & Databricks Genie",
+      shortSubtitle: "Databricks · Spark · Amazon S3",
+      category: "data",
+      categoryLabel: "Data Engineering",
+      statusLabel: "Lakehouse · BI",
+      technologies: [
+        "Databricks",
+        "Apache Spark",
+        "PySpark",
+        "Spark SQL",
+        "Amazon S3",
+        "Delta Lake",
+      ],
+      description:
+        "Multi-source sports bar data engineering lakehouse built on Databricks, Apache Spark, Amazon S3, and Delta Lake with Bronze/Silver/Gold layers, scheduled nightly pipeline runs, BI reporting, and Databricks Genie natural-language exploration.",
+      features: [
+        "Multi-source Bronze, Silver & Gold lakehouse layers",
+        "Delta Lake & PySpark transformation pipelines",
+        "Amazon S3 raw & curated storage layout",
+        "Scheduled nightly pipeline execution",
+        "BI dashboards & Databricks Genie analytics integration",
+      ],
+      architectureHighlights: [
+        {
+          label: "Multi-Source Ingestion",
+          detail:
+            "Unifies distinct operational datasets from Amazon S3 into a consistent Bronze layer with reproducible Spark SQL transformations.",
+        },
+        {
+          label: "Scheduled Nightly Orchestration",
+          detail:
+            "Automates end-to-end Bronze → Silver → Gold refreshes on a scheduled nightly cadence for up-to-date reporting.",
+        },
+        {
+          label: "BI & Databricks Genie",
+          detail:
+            "Exposes curated Gold tables for interactive BI dashboards and conversational SQL exploration via Databricks Genie.",
+        },
+      ],
+      githubUrl:
+        "https://github.com/Mamidisanjay/Atlikon-Sports-Bar-Data-Engineering-Lakehouse-Platform",
+      image: assetPath("/images/atlikon-lakehouse.jpg"),
+      realScreenshot: {
+        src: assetPath("/images/real/atlikon-run.png"),
+        caption: "Actual Atlikon Databricks Pipeline Run",
+      },
+      previewType: "atlikon",
+    },
+    {
+      id: "diffusion-aware-forgery-detection",
+      index: "03",
       title: "Diffusion-Aware Forgery Detection",
       shortTitle: "Diffusion-Aware Forgery Detection",
       subtitle: "GAN & Diffusion Synthetic Image Forensics Framework",
@@ -341,7 +453,7 @@ export const portfolioData = {
     },
     {
       id: "explainable-ai-fruit-quality",
-      index: "02",
+      index: "04",
       title: "Explainable AI for Fruit Quality Decisions",
       shortTitle: "Explainable AI Fruit Quality",
       subtitle: "Lightweight CNN with Grad-CAM Visual Explanations",
@@ -398,7 +510,7 @@ export const portfolioData = {
     },
     {
       id: "platter-ordering-platform",
-      index: "03",
+      index: "05",
       title: "Platter – Food Ordering & Delivery Platform",
       shortTitle: "Platter",
       subtitle: "Full-Stack Platform Built with an AI-First Engineering Workflow",
@@ -467,7 +579,7 @@ export const portfolioData = {
     },
     {
       id: "one-stop-cinema",
-      index: "04",
+      index: "06",
       title: "One Stop Cinema – Casting Platform",
       shortTitle: "One Stop Cinema",
       subtitle: "Real-Time Talent & Agent Casting Marketplace",
@@ -519,118 +631,6 @@ export const portfolioData = {
       image: assetPath("/images/one-stop-cinema.jpg"),
       supportsSimulator: true,
       previewType: "one-stop-cinema",
-    },
-    {
-      id: "transportation-analytics-goodcabs",
-      index: "05",
-      title: "Transportation Analytics Data Platform (The GoodCabs)",
-      shortTitle: "The GoodCabs Lakehouse",
-      subtitle: "End-to-End Medallion Lakehouse for 356K+ Ride Transactions",
-      shortSubtitle: "Databricks · PySpark · Delta Lake",
-      category: "data",
-      categoryLabel: "Data Engineering",
-      statusLabel: "356K+ Rows",
-      technologies: [
-        "Databricks",
-        "PySpark",
-        "Spark SQL",
-        "Databricks LakeFlow",
-        "Delta Lake",
-        "Amazon S3",
-        "Unity Catalog",
-      ],
-      description:
-        "End-to-end transportation analytics data platform implementing Bronze, Silver, and Gold Medallion Architecture to process 356K+ ride-hailing transactions with Auto Loader, Auto CDC, SCD Type 1, declarative expectations, and Unity Catalog RBAC.",
-      features: [
-        "Processed 356K+ ride-hailing transactions",
-        "Bronze, Silver & Gold Medallion Architecture",
-        "Incremental ingestion using Auto Loader (cloudFiles)",
-        "LakeFlow Auto CDC & SCD Type 1 processing",
-        "Declarative data quality expectations",
-        "Unity Catalog role-based access control",
-      ],
-      metrics: [
-        { label: "Processed", value: "356K+", sublabel: "Ride transactions" },
-        { label: "Architecture", value: "3-Layer", sublabel: "Bronze · Silver · Gold" },
-        { label: "Governance", value: "Unity", sublabel: "RBAC access control" },
-      ],
-      architectureHighlights: [
-        {
-          label: "Bronze → Silver → Gold Flow",
-          detail:
-            "Raw S3 files land incrementally via Auto Loader (cloudFiles), are cleansed with declarative expectations in Silver, and modeled into analytics tables in Gold.",
-        },
-        {
-          label: "LakeFlow Auto CDC & SCD Type 1",
-          detail:
-            "Applies automated change-data-capture merges to maintain current entity state cleanly without duplicate records.",
-        },
-        {
-          label: "Unity Catalog Governance",
-          detail:
-            "Enforces centralized schema cataloging, lineage visibility, and fine-grained RBAC across lakehouse assets.",
-        },
-      ],
-      githubUrl: "https://github.com/Mamidisanjay/The-GoodCabs",
-      image: assetPath("/images/transportation-lakehouse.jpg"),
-      realScreenshot: {
-        src: assetPath("/images/real/goodcabs-dash.png"),
-        caption: "Actual GoodCabs Databricks Analytics Dashboard",
-      },
-      previewType: "goodcabs",
-    },
-    {
-      id: "atlikon-sports-bar-lakehouse",
-      index: "06",
-      title: "Atlikon – Sports Bar Data Engineering & Lakehouse Platform",
-      shortTitle: "Atlikon Lakehouse",
-      subtitle: "Multi-Source Medallion Lakehouse with BI & Databricks Genie",
-      shortSubtitle: "Databricks · Spark · Amazon S3",
-      category: "data",
-      categoryLabel: "Data Engineering",
-      statusLabel: "Lakehouse · BI",
-      technologies: [
-        "Databricks",
-        "Apache Spark",
-        "PySpark",
-        "Spark SQL",
-        "Amazon S3",
-        "Delta Lake",
-      ],
-      description:
-        "Multi-source sports bar data engineering lakehouse built on Databricks, Apache Spark, Amazon S3, and Delta Lake with Bronze/Silver/Gold layers, scheduled nightly pipeline runs, BI reporting, and Databricks Genie natural-language exploration.",
-      features: [
-        "Multi-source Bronze, Silver & Gold lakehouse layers",
-        "Delta Lake & PySpark transformation pipelines",
-        "Amazon S3 raw & curated storage layout",
-        "Scheduled nightly pipeline execution",
-        "BI dashboards & Databricks Genie analytics integration",
-      ],
-      architectureHighlights: [
-        {
-          label: "Multi-Source Ingestion",
-          detail:
-            "Unifies distinct operational datasets from Amazon S3 into a consistent Bronze layer with reproducible Spark SQL transformations.",
-        },
-        {
-          label: "Scheduled Nightly Orchestration",
-          detail:
-            "Automates end-to-end Bronze → Silver → Gold refreshes on a scheduled nightly cadence for up-to-date reporting.",
-        },
-        {
-          label: "BI & Databricks Genie",
-          detail:
-            "Exposes curated Gold tables for interactive BI dashboards and conversational SQL exploration via Databricks Genie.",
-        },
-      ],
-      githubUrl:
-        "https://github.com/Mamidisanjay/Atlikon-Sports-Bar-Data-Engineering-Lakehouse-Platform",
-      image: assetPath("/images/atlikon-lakehouse.jpg"),
-      realScreenshot: {
-        src: assetPath("/images/real/atlikon-run.png"),
-        caption: "Actual Atlikon Databricks Pipeline Run",
-      },
-      previewType: "atlikon",
     },
   ] satisfies ProjectItem[],
 
