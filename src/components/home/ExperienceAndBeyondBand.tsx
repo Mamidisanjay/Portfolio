@@ -20,6 +20,7 @@ import {
 } from "lucide-react";
 import { portfolioData } from "@/data/portfolioData";
 import { useInteractiveTiltEnabled } from "@/hooks/useFinePointer";
+import { assetPath } from "@/lib/assetPath";
 
 const BEYOND_TRAITS = [
   {
@@ -402,7 +403,7 @@ export function ExperienceAndBeyondBand({
                   className="relative w-[132px] min-[390px]:w-[148px] sm:w-[162px] aspect-[1259/481] select-none"
                 >
                   <Image
-                    src="/images/sanjay-signature.png"
+                    src={assetPath("/images/sanjay-signature.png")}
                     alt="Handwritten signature of Jaya Naga Sanjay Mamidi"
                     fill
                     unoptimized
@@ -450,7 +451,7 @@ export function ExperienceAndBeyondBand({
                   className="relative w-32 min-[390px]:w-36 sm:w-44 h-36 min-[390px]:h-40 sm:h-44 z-10"
                 >
                   <Image
-                    src="/images/sanjay-mono.png"
+                    src={assetPath("/images/sanjay-mono.png")}
                     alt="Jaya Naga Sanjay Mamidi monochrome portrait"
                     fill
                     unoptimized

@@ -4,6 +4,7 @@ import React from "react";
 import Image from "next/image";
 import { motion, useReducedMotion, type MotionValue } from "framer-motion";
 import { ArrowDown } from "lucide-react";
+import { assetPath } from "@/lib/assetPath";
 
 interface HeroVisualOrbitProps {
   parallaxX: MotionValue<number>;
@@ -232,7 +233,7 @@ export function HeroVisualOrbit({
           className="relative z-10 w-[235px] min-[390px]:w-[285px] sm:w-[355px] lg:w-[400px] h-[320px] min-[390px]:h-[380px] sm:h-[470px] lg:h-[525px] transition-transform duration-300"
         >
           <Image
-            src="/images/sanjay-hero.png"
+            src={assetPath("/images/sanjay-hero.png")}
             alt="Jaya Naga Sanjay Mamidi portrait"
             fill
             priority

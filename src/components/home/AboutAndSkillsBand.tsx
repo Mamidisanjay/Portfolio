@@ -25,6 +25,7 @@ import {
 import { portfolioData } from "@/data/portfolioData";
 import { useInteractiveTiltEnabled } from "@/hooks/useFinePointer";
 import { LiveVibeWidget } from "./LiveVibeWidget";
+import { assetPath } from "@/lib/assetPath";
 
 interface AboutAndSkillsBandProps {
   calmMode: boolean;
@@ -291,7 +292,7 @@ export function AboutAndSkillsBand({ calmMode }: AboutAndSkillsBandProps) {
                 className="relative mx-auto w-[210px] min-[390px]:w-[245px] sm:w-[270px] aspect-[3/4]"
               >
                 <Image
-                  src="/images/sanjay-mono.png"
+                  src={assetPath("/images/sanjay-mono.png")}
                   alt="Jaya Naga Sanjay Mamidi monochrome portrait"
                   fill
                   unoptimized

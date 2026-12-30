@@ -1,6 +1,13 @@
 import type { NextConfig } from "next";
 
+const isGithubPages = process.env.GITHUB_PAGES === "true";
+const basePath = isGithubPages ? "/Portfolio" : "";
+
 const nextConfig: NextConfig = {
+  output: "export",
+  trailingSlash: true,
+  basePath: isGithubPages ? "/Portfolio" : undefined,
+  assetPrefix: isGithubPages ? "/Portfolio/" : undefined,
   turbopack: {
     root: process.cwd(),
   },
@@ -12,6 +19,7 @@ const nextConfig: NextConfig = {
     unoptimized: true,
   },
   env: {
+    NEXT_PUBLIC_BASE_PATH: basePath,
     NEXT_PUBLIC_EMAILJS_SERVICE_ID:
       process.env.VITE_EMAILJS_SERVICE_ID ??
       process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID ??

@@ -1,3 +1,5 @@
+import { assetPath } from "@/lib/assetPath";
+
 export interface SkillDomain {
   id: string;
   index: string;
@@ -143,7 +145,7 @@ export const portfolioData = {
       phoneRaw: "+917013427268",
       github: "https://github.com/Mamidisanjay",
       linkedin: "https://www.linkedin.com/in/jaya-naga-sanjay-mamidi/",
-      resumePdf: "/resumes/sanjay-fullstack-resume.pdf",
+      resumePdf: assetPath("/resumes/sanjay-fullstack-resume.pdf"),
     },
   },
 
@@ -334,7 +336,7 @@ export const portfolioData = {
       ],
       githubUrl:
         "https://github.com/Mamidisanjay/diffusion-aware-forgery-detection",
-      image: "/images/diffusion-forgery.jpg",
+      image: assetPath("/images/diffusion-forgery.jpg"),
       previewType: "diffusion-forgery",
     },
     {
@@ -391,7 +393,7 @@ export const portfolioData = {
       ],
       githubUrl:
         "https://github.com/Mamidisanjay/Explainable-AI-for-Fruit-quality-decision",
-      image: "/images/fruit-quality-xai.jpg",
+      image: assetPath("/images/fruit-quality-xai.jpg"),
       previewType: "fruit-quality",
     },
     {
@@ -460,7 +462,7 @@ export const portfolioData = {
         },
       ],
       githubUrl: "https://github.com/Mamidisanjay/Platter",
-      image: "/images/platter.jpg",
+      image: assetPath("/images/platter.jpg"),
       previewType: "platter",
     },
     {
@@ -514,7 +516,7 @@ export const portfolioData = {
       ],
       githubUrl: "https://github.com/Mamidisanjay/OneStopCinema",
       liveUrl: "https://castlink.onestopcinema.com/",
-      image: "/images/one-stop-cinema.jpg",
+      image: assetPath("/images/one-stop-cinema.jpg"),
       supportsSimulator: true,
       previewType: "one-stop-cinema",
     },
@@ -570,9 +572,9 @@ export const portfolioData = {
         },
       ],
       githubUrl: "https://github.com/Mamidisanjay/The-GoodCabs",
-      image: "/images/transportation-lakehouse.jpg",
+      image: assetPath("/images/transportation-lakehouse.jpg"),
       realScreenshot: {
-        src: "/images/real/goodcabs-dash.png",
+        src: assetPath("/images/real/goodcabs-dash.png"),
         caption: "Actual GoodCabs Databricks Analytics Dashboard",
       },
       previewType: "goodcabs",
@@ -623,9 +625,9 @@ export const portfolioData = {
       ],
       githubUrl:
         "https://github.com/Mamidisanjay/Atlikon-Sports-Bar-Data-Engineering-Lakehouse-Platform",
-      image: "/images/atlikon-lakehouse.jpg",
+      image: assetPath("/images/atlikon-lakehouse.jpg"),
       realScreenshot: {
-        src: "/images/real/atlikon-run.png",
+        src: assetPath("/images/real/atlikon-run.png"),
         caption: "Actual Atlikon Databricks Pipeline Run",
       },
       previewType: "atlikon",
@@ -697,7 +699,7 @@ export const portfolioData = {
       code: "C_BCBDC",
       featured: true,
       accent: "sap",
-      badgeImage: "/images/badges/sap-bcbdc.png",
+      badgeImage: assetPath("/images/badges/sap-bcbdc.png"),
       badgeAlt: "Official SAP Certified – SAP Business Data Cloud badge",
       scope:
         "Official SAP certification (C_BCBDC) validating expertise in SAP Business Data Cloud architecture, data integration, governance, and analytics.",
@@ -718,7 +720,7 @@ export const portfolioData = {
       category: "Generative AI & Cloud Certification",
       code: "1Z0-1127-25",
       accent: "oracle",
-      badgeImage: "/images/badges/oracle-logo.svg",
+      badgeImage: assetPath("/images/badges/oracle-logo.svg"),
       badgeAlt: "Official Oracle logo",
       scope:
         "Oracle Cloud Infrastructure 2025 Generative AI Professional certification covering LLMs, prompt engineering, RAG workflows, fine-tuning, and OCI AI deployment.",
@@ -739,7 +741,7 @@ export const portfolioData = {
       issuer: "MongoDB",
       category: "Database Administration Certification",
       accent: "mongodb",
-      badgeImage: "/images/badges/mongodb-dba.png",
+      badgeImage: assetPath("/images/badges/mongodb-dba.png"),
       badgeAlt: "Official MongoDB Associate Database Administrator badge",
       scope:
         "Official MongoDB Credly badge validating practical database administration, security, replication, indexing, and operational monitoring.",
@@ -754,7 +756,7 @@ export const portfolioData = {
       issuer: "SmartInternz",
       category: "Full-Stack Web Certification",
       accent: "mern",
-      badgeImage: "/images/badges/smartinternz.png",
+      badgeImage: assetPath("/images/badges/smartinternz.png"),
       badgeAlt: "SmartInternz logo",
       scope:
         "Verified SmartInternz credential covering end-to-end web application development across MongoDB, Express.js, React, and Node.js.",
@@ -771,7 +773,7 @@ export const portfolioData = {
       role: "Full-Stack / Software Engineer",
       nameLabel: "Jaya Naga Sanjay Mamidi",
       subtitle: "Java 21 · Spring Boot · React · Node.js · PostgreSQL · Redis · Elasticsearch",
-      file: "/resumes/sanjay-fullstack-resume.pdf",
+      file: assetPath("/resumes/sanjay-fullstack-resume.pdf"),
       downloadName: "Jaya_Naga_Sanjay_Mamidi_FullStack_Resume.pdf",
     },
     {
@@ -780,7 +782,7 @@ export const portfolioData = {
       role: "AI / ML Engineer",
       nameLabel: "Jaya Naga Sanjay Mamidi",
       subtitle: "PyTorch · TensorFlow · CLIP ViT-L/14 · CNN · Grad-CAM · DWT · Flask",
-      file: "/resumes/sanjay-aiml-resume.pdf",
+      file: assetPath("/resumes/sanjay-aiml-resume.pdf"),
       downloadName: "Jaya_Naga_Sanjay_Mamidi_AIML_Resume.pdf",
     },
     {
@@ -789,7 +791,7 @@ export const portfolioData = {
       role: "Data Engineer",
       nameLabel: "Jaya Naga Sanjay Mamidi",
       subtitle: "Databricks · PySpark · Spark SQL · Delta Lake · LakeFlow · Unity Catalog",
-      file: "/resumes/sanjay-data-engineering-resume.pdf",
+      file: assetPath("/resumes/sanjay-data-engineering-resume.pdf"),
       downloadName: "Jaya_Naga_Sanjay_Mamidi_Data_Engineering_Resume.pdf",
     },
   ] satisfies ResumeTrack[],

@@ -7,6 +7,7 @@ import {
 } from "next/font/google";
 import "./globals.css";
 import { MotionProvider } from "@/components/MotionProvider";
+import { assetPath } from "@/lib/assetPath";
 
 const playfairDisplay = Playfair_Display({
   subsets: ["latin"],
@@ -83,7 +84,7 @@ export const metadata: Metadata = {
     follow: true,
   },
   icons: {
-    icon: "/favicon.svg",
+    icon: assetPath("/favicon.svg"),
   },
 };
 

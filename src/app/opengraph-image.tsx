@@ -1,5 +1,7 @@
 import { ImageResponse } from "next/og";
 
+export const dynamic = "force-static";
+
 export const alt =
   "Jaya Naga Sanjay Mamidi — Software Developer | Full Stack, AI/ML & Data Engineering";
 export const size = {
