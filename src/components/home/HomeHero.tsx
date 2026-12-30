@@ -214,8 +214,12 @@ export function HomeHero({
                 <span className="text-[#F59E0B]">Sanjay Mamidi</span>
               </div>
               <p className="text-xs sm:text-sm text-[#9CA3AF] max-w-lg leading-relaxed">
-                I&apos;m a developer passionate about building software, exploring
-                AI and engineering scalable data solutions.
+                Computer Science graduate from{" "}
+                <span className="text-[#F7F4ED] font-medium">
+                  VIT-AP University
+                </span>{" "}
+                passionate about building software, exploring AI and engineering
+                scalable data solutions.
               </p>
               <p className="text-[11px] sm:text-xs font-mono text-[#D1D5DB]/80 pt-0.5">
                 {portfolioData.personal.designationLine}
