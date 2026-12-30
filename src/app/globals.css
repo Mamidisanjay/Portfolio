@@ -43,7 +43,7 @@ html {
   top: 0;
   left: 50%;
   transform: translateX(-50%);
-  width: min(92%, 1260px);
+  width: min(94%, 1520px);
   height: 1px;
   background: linear-gradient(
     90deg,

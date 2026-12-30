@@ -53,7 +53,7 @@ export function ClosingCtaFooter({
         className="absolute -bottom-24 left-0 w-[340px] sm:w-[560px] h-[200px] sm:h-[240px] bg-[radial-gradient(ellipse_at_bottom_left,rgba(249,115,22,0.42),rgba(245,158,11,0.12)_55%,transparent_75%)] blur-2xl pointer-events-none"
       />
 
-      <div className="relative z-10 max-w-[1260px] 2xl:max-w-[1360px] mx-auto px-4 min-[390px]:px-5 sm:px-8 space-y-8 perspective-1200">
+      <div className="relative z-10 max-w-[1440px] 2xl:max-w-[1520px] mx-auto px-4 min-[390px]:px-5 sm:px-8 space-y-8 perspective-1200">
         <motion.div
           initial={
             staticMode

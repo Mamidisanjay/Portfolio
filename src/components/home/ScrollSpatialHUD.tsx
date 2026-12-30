@@ -74,7 +74,7 @@ export function ScrollSpatialHUD({ calmMode }: { calmMode: boolean }) {
       {/* Desktop Right-Edge Spatial Depth Compass (only when wide gutter exists — never overlaps buttons/text) */}
       <aside
         aria-label="Section depth navigation"
-        className="hidden min-[1560px]:flex fixed right-4 top-1/2 -translate-y-1/2 z-40 flex-col items-end gap-2.5 pointer-events-none"
+        className="hidden min-[1680px]:flex fixed right-4 top-1/2 -translate-y-1/2 z-40 flex-col items-end gap-2.5 pointer-events-none"
       >
         {WAYPOINTS.map((wp) => {
           const isActive = activeId === wp.id;

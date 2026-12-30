@@ -120,7 +120,7 @@ export function HomeHeader({
           className="absolute bottom-0 left-0 right-0 h-[1.5px] origin-left bg-gradient-to-r from-[#F97316] via-[#FB923C] to-[#F59E0B] opacity-85"
         />
 
-        <div className="max-w-[1260px] 2xl:max-w-[1360px] mx-auto px-4 min-[390px]:px-5 sm:px-8 flex items-center justify-between gap-2 sm:gap-4">
+        <div className="max-w-[1440px] 2xl:max-w-[1520px] mx-auto px-4 min-[390px]:px-5 sm:px-8 flex items-center justify-between gap-2 sm:gap-4">
           {/* Brand Logo SANJAY. */}
           <a
             href="#hero"

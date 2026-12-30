@@ -200,7 +200,7 @@ export function AboutAndSkillsBand({ calmMode }: AboutAndSkillsBandProps) {
         className="absolute top-1/3 left-1/2 -translate-x-1/2 w-[520px] sm:w-[780px] h-[360px] sm:h-[420px] rounded-full bg-[radial-gradient(ellipse_at_center,rgba(249,115,22,0.08),transparent_70%)] blur-3xl pointer-events-none"
       />
 
-      <div className="relative z-10 max-w-[1260px] 2xl:max-w-[1360px] mx-auto px-4 min-[390px]:px-5 sm:px-8 space-y-5 sm:space-y-6">
+      <div className="relative z-10 max-w-[1440px] 2xl:max-w-[1520px] mx-auto px-4 min-[390px]:px-5 sm:px-8 space-y-5 sm:space-y-6">
         {/* Top Editorial Chapter Header */}
         <motion.div
           initial={staticMode ? false : { opacity: 0, y: 20 }}

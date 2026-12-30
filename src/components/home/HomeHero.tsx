@@ -114,7 +114,7 @@ export function HomeHero({
                 transformOrigin: "center top",
               }
         }
-        className="relative z-10 max-w-[1260px] 2xl:max-w-[1360px] mx-auto px-4 min-[390px]:px-5 sm:px-8"
+        className="relative z-10 max-w-[1440px] 2xl:max-w-[1520px] mx-auto px-4 min-[390px]:px-5 sm:px-8"
       >
         <div className="grid lg:grid-cols-12 gap-8 lg:gap-6 items-center">
           {/* Left Hero Column */}
