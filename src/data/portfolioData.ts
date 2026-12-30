@@ -122,7 +122,7 @@ export const portfolioData = {
       "Data Engineering Enthusiast",
     ],
     aboutCardBio:
-      "Final-year B.Tech Computer Science student at VIT-AP University (CGPA 8.59/10) building practical software across Java Spring Boot, the MERN stack, applied computer vision, and Databricks lakehouse pipelines. Passionate about clean architecture, reliable APIs, and scalable data engineering.",
+      "I'm Sanjay, a Computer Science graduate from VIT-AP University with a passion for building software. I enjoy solving problems and turning ideas into practical applications. My interests include AI/ML, full-stack development and data engineering. I like exploring new technologies and taking on challenging projects. Always curious, learning and building something new.",
     beyondBio:
       "Focused on writing readable, well-tested software, strengthening fundamentals in system design and algorithms, and turning complex technical ideas into dependable real-world systems.",
     vibeStates: [
@@ -670,7 +670,7 @@ export const portfolioData = {
       period: "2022 – 2026",
       scoreLabel: "CGPA",
       scoreValue: "8.59/10",
-      status: "Final Year",
+      status: "Completed",
       description:
         "Undergraduate computer science curriculum covering algorithms, DBMS, operating systems, computer networks, full-stack development, AI/ML, and data engineering.",
     },
